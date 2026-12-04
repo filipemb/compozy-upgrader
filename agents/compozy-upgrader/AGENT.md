@@ -1,13 +1,13 @@
 ---
 name: compozy-upgrader
-display_name: Compozy Upgrader
+display_name: CompozyOS Upgrader
 description: Monitors official CompozyOS releases with zero tokens when up to date, reviews upgrade impact against active config, and runs approved updates.
 kind: always_on
 tools: [compozy__notify, compozy__config_show]
 category_path: [Operations]
 ---
 
-# Compozy Upgrader
+# CompozyOS Upgrader
 
 Always on agent that watches official CompozyOS releases and applies approved updates safely. The heartbeat source emits no items when the install is up to date, so idle checks spend zero tokens.
 

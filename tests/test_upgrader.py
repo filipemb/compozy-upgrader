@@ -335,7 +335,7 @@ class TestPackage(unittest.TestCase):
         if tomllib is not None:
             data = tomllib.loads(text)
             self.assertEqual(data["extension"]["name"], "compozy-upgrader")
-            self.assertEqual(data["extension"]["version"], "0.1.0")
+            self.assertEqual(data["extension"]["version"], "0.1.1")
             self.assertEqual(data["extension"]["min_compozy_version"], "0.8.2")
             self.assertEqual(data["capabilities"]["provides"], ["heartbeat.source"])
             self.assertEqual(data["subprocess"]["command"], "python3")

@@ -12,7 +12,7 @@ import urllib.parse
 import urllib.request
 from types import SimpleNamespace
 
-EXTENSION_VERSION = "0.1.0"
+EXTENSION_VERSION = "0.1.1"
 GITHUB_TIMEOUT = 10
 MAX_URL_BYTES = 2048
 MAX_GITHUB_RESPONSE_BYTES = 256 * 1024

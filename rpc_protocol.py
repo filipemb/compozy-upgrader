@@ -6,7 +6,7 @@ import math
 from process_io import bound_utf8
 
 EXTENSION_NAME = "compozy-upgrader"
-EXTENSION_VERSION = "0.1.0"
+EXTENSION_VERSION = "0.1.1"
 PROTOCOL_VERSION = "1"
 MAX_LINE_BYTES = 1024 * 1024
 MAX_SHUTDOWN_DEADLINE_MS = 86_400_000
@@ -19,9 +19,9 @@ INITIALIZE_RESPONSE = {
     "protocol_version": "1",
     "extension_info": {
         "name": "compozy-upgrader",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "sdk_name": "compozy-upgrader-python",
-        "sdk_version": "0.1.0",
+        "sdk_version": "0.1.1",
     },
     "accepted_capabilities": {
         "provides": ["heartbeat.source"],

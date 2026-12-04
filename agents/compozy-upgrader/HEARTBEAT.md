@@ -20,7 +20,7 @@ actions:
     auto_accept: false
 ---
 
-# Compozy Upgrader heartbeat triage
+# CompozyOS Upgrader heartbeat triage
 
 Read only triage. Make no tool calls while deciding.
 

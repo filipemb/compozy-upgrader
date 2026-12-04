@@ -30,7 +30,7 @@ def _init_params(**over):
         "protocol_version": "1",
         "supported_protocol_versions": ["1"],
         "session_nonce": "nonce-1",
-        "extension": {"name": "compozy-upgrader", "version": "0.1.0"},
+        "extension": {"name": "compozy-upgrader", "version": "0.1.1"},
         "capabilities": {"provides": ["heartbeat.source"], "granted_permissions": []},
         "runtime": {
             "health_check_interval_ms": 30000,
